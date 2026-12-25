@@ -1,4 +1,5 @@
-name: Generate Contribution Snake
+
+name: Generate Snake
 
 on:
   schedule:
@@ -15,7 +16,7 @@ jobs:
     steps:
       - uses: Platane/snk@v3
         with:
-          github_user_name: aryanyadav-cr
+          github_user_name: aryanyadav077
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
