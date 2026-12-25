@@ -121,8 +121,7 @@ A personal website showcasing my development skills, projects, and journey as a 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aryanyadav-cr/aryanyadav-cr/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
+<img src="https://raw.githubusercontent.com/aryanyadav077/aryanyadav077/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 </div>
 
 ---
