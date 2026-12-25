@@ -1,209 +1,181 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF,7F5AF0,4F46E5&height=220&section=header&text=Aryan%20Yadav&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:312E81,50:6D28D9,100:4F46E5&height=230&section=header&text=ARYAN%20YADAV&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20DEVELOPER%20%7C%20MERN%20STACK&descSize=16&descAlignY=65&descColor=C4B5FD" width="100%"/>
 
-# Hi 👋 I'm Aryan Yadav
+### Hey there! 👋 Welcome to my GitHub
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=7F5AF0&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;MERN+Stack+Developer;Building+Secure+Web+Applications;Open+Source+Learner;Always+Learning+New+Technologies"/>
-
-<p>
-<img src="https://img.shields.io/badge/BCA%20Student-COER%20University-7F5AF0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Location-Haridwar%2C%20India-6C63FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Open%20To-Internships-success?style=for-the-badge"/>
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Software+Developer;MERN+Stack+Developer;Building+Real-World+Web+Applications;Exploring+Python+%26+Backend+Development;Turning+Ideas+Into+Code"/>
 
 <p>
-
-<a href="https://yad-portfolio.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://safevault7.netlify.app/">
-<img src="https://img.shields.io/badge/SafeVault-Live-7F5AF0?style=for-the-badge"/>
-</a>
-
-<a href="https://www.linkedin.com/in/aryan-yadav-1937522b4">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:aryanyadav9660@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+  <img src="https://img.shields.io/badge/🎓_BCA-COER_University-6D28D9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/📍_Haridwar-India-4F46E5?style=flat-square"/>
+  <img src="https://img.shields.io/badge/💼_Open_to-Opportunities-7C3AED?style=flat-square"/>
 </p>
 
-![](https://komarev.com/ghpvc/?username=aryanyadav-cr&style=for-the-badge&color=7F5AF0)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://yad-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryan-yadav-1937522b4)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanyadav9660@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=aryanyadav-cr&label=PROFILE+VIEWS&color=7C3AED&style=flat-square"/>
 
 </div>
 
 ---
 
-# 💫 About Me
+## 👨‍💻 About Me
 
-🚀 Passionate **Full Stack MERN Developer** and **BCA Student** dedicated to building secure, scalable, and user-friendly web applications.
+I'm a final-year BCA student and aspiring **Software Developer** who enjoys building practical, responsive, and user-friendly web applications.
 
-- 🔭 Currently building **SafeVault – Password Manager**
-- 🌱 Learning **Advanced MERN Stack, Backend Development & System Design**
-- 💻 Passionate about **Software Engineering** and **Modern Web Technologies**
-- 🤝 Open to **Internships, Freelance Projects & Open Source Collaboration**
-- ⚡ Enjoy building responsive UIs with **React.js** and robust backend services using **Node.js, Express.js & MongoDB**
+- 🔭 Building full-stack applications using the MERN stack.
+- 🌱 Currently learning Python and Data Structures & Algorithms.
+- 💻 Interested in backend development, software engineering, and problem-solving.
+- 🔐 Exploring real-time communication, authentication, and secure application development.
+- 🎯 Goal: Become a skilled software developer and contribute to real-world projects.
 
 ---
 
-# 🛠 Tech Stack
+## ⚡ Tech Stack
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,js,html,css"/>
-</p>
-
-### Frontend
+**Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,tailwind,ejs"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python"/>
 </p>
 
-### Backend
+**Frontend Development**
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql"/>
+<img src="https://skillicons.dev/icons?i=react,tailwind,vite,ejs"/>
 </p>
 
-### Tools
+**Backend & Database**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,supabase"/>
+</p>
+
+**Tools & Technologies**
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman"/>
 </p>
 
----
-
-# 🚀 Featured Projects
-
-<details>
-<summary><b>🔐 SafeVault - Password Manager</b></summary>
-
-A secure password manager built using the MERN Stack.
-
-| Feature | Details |
-|---------|---------|
-| Frontend | React.js + Tailwind CSS |
-| Backend | Node.js + Express.js |
-| Database | MongoDB |
-| APIs | REST API |
-| Live | https://safevault7.netlify.app/ |
-
-</details>
-
-<details>
-<summary><b>💼 LinkedIn Clone</b></summary>
-
-A responsive LinkedIn-inspired web application built with React.js.
-
-</details>
-
-<details>
-<summary><b>🌐 Portfolio Website</b></summary>
-
-Personal portfolio showcasing projects, skills, and achievements.
-
-Live: https://yad-portfolio.netlify.app/
-
-</details>
+**Currently Exploring:** Data Structures & Algorithms, WebSockets, and Backend Architecture.
 
 ---
 
-# 📊 GitHub Analytics
+## 🚀 Featured Projects
 
-<p align="center">
+### 🔐 PassKeeper — Password Manager
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanyadav-cr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+A full-stack password manager designed to organize and manage saved credentials through a responsive interface.
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=aryanyadav-cr&theme=tokyonight&hide_border=true"/>
+- Password management with CRUD operations.
+- Search and filter functionality.
+- Password visibility and strength indicator.
+- REST API integration.
 
-</p>
+**Tech:** React.js · Vite · Tailwind CSS · Node.js · Express.js · Supabase
 
-<p align="center">
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit-7C3AED?style=flat-square)](https://safevault7.netlify.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanyadav-cr/manager)
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanyadav-cr&layout=compact&theme=tokyonight&hide_border=true"/>
+### 💬 Real-Time Chat Application
 
-</p>
+A real-time messaging application built to enable instant communication without refreshing the page.
+
+- Real-time messaging using WebSockets.
+- Redis Pub/Sub for message broadcasting.
+- React-based chat interface.
+- Backend architecture designed for multiple server instances.
+
+**Tech:** React.js · Node.js · WebSocket · Redis · MongoDB
+
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanyadav-cr/websocket-chat-app)
+
+### 🌐 Personal Portfolio
+
+A personal website showcasing my development skills, projects, and journey as a software developer.
+
+[![Live Portfolio](https://img.shields.io/badge/Live_Website-Visit-7C3AED?style=flat-square)](https://yad-portfolio.netlify.app/)
 
 ---
 
-# 🏆 GitHub Trophies
+## 📊 GitHub Statistics
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=aryanyadav-cr&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&row=1&column=6"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanyadav-cr&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"/>
 
-</p>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=aryanyadav-cr&theme=midnight-purple&hide_border=true"/>
 
----
+<br/>
 
-# 📈 Contribution Graph
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanyadav-cr&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8"/>
 
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanyadav-cr&theme=tokyo-night&hide_border=true"/>
-
-</p>
+</div>
 
 ---
 
-# 🚀 Current Focus
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/aryanyadav-cr/aryanyadav-cr/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+
+</div>
+
+---
+
+## 🎯 Current Focus
 
 ```yaml
-Learning:
-  - Advanced MERN Stack
+Currently_Learning:
+  - Python
+  - Data Structures & Algorithms
   - Backend Development
-  - System Design
 
-Building:
-  - SafeVault Password Manager
-  - Full Stack Web Applications
+Working_With:
+  - React.js
+  - Node.js
+  - Express.js
+  - MongoDB
 
 Exploring:
-  - REST APIs
-  - Authentication
-  - Database Optimization
+  - WebSockets
+  - Redis
+  - Backend Architecture
+  - Authentication Systems
 
-Open_To:
-  - Software Development Internships
-  - Open Source Collaboration
-  - Freelance Projects
+Goals:
+  - Build Real-World Applications
+  - Improve Problem-Solving Skills
+  - Grow as a Software Developer
 ```
 
 ---
 
-# 📫 Connect With Me
-
-<p align="center">
-
-<a href="mailto:aryanyadav9660@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/aryan-yadav-1937522b4">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/aryanyadav-cr">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://yad-portfolio.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
-</p>
-
----
+## 🤝 Let's Connect
 
 <div align="center">
 
-### ⭐ "Building scalable web applications, one project at a time."
+<a href="https://github.com/aryanyadav-cr">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/aryan-yadav-1937522b4">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:aryanyadav9660@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://yad-portfolio.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF,7F5AF0,4F46E5&height=120&section=footer"/>
+<br/><br/>
+
+### 💜 Building. Learning. Improving. Repeating.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:4F46E5&height=120&section=footer" width="100%"/>
 
 </div>
