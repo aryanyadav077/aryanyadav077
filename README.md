@@ -105,17 +105,15 @@ A personal website showcasing my development skills, projects, and journey as a 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanyadav-cr&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=aryanyadav077&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github&include_all_commits=true"/>
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=aryanyadav-cr&theme=midnight-purple&hide_border=true"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=aryanyadav077&theme=midnight-purple&hide_border=true"/>
 
 <br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanyadav-cr&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aryanyadav077&layout=compact&theme=midnight-purple&hide_border=true&langs_count=8"/>
 
 </div>
-
----
 
 ## 🐍 Contribution Activity
 
