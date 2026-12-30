@@ -27,7 +27,7 @@
 I'm a final-year BCA student and aspiring **Software Developer** who enjoys building practical, responsive, and user-friendly web applications.
 
 - 🔭 Building full-stack applications using the MERN stack.
-- 🌱 Currently learning Python and Data Structures & Algorithms.
+- 🌱 Currently learning  Data Structures & Algorithms.
 - 💻 Interested in backend development, software engineering, and problem-solving.
 - 🔐 Exploring real-time communication, authentication, and secure application development.
 - 🎯 Goal: Become a skilled software developer and contribute to real-world projects.
